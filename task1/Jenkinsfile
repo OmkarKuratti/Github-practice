@@ -1,13 +1,13 @@
 pipleline{
 	agent any
 	stages{
-		stage('git checkout'){
+		stage("git checkout"){
 			steps{
-				git: branch 'main' , url: 'https://github.com/OmkarKuratti/Github-practice.git'
+				git branch: 'main' , url: 'https://github.com/OmkarKuratti/Github-practice.git'
 			}
 		}
 
-		stage('shell script'){
+		stage("shell script"){
 			steps{
 				sh './script.sh'
 			}
