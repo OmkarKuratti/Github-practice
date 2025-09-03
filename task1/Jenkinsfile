@@ -1,0 +1,16 @@
+pipleline{
+	agent any
+	stages{
+		stage('git checkout'){
+			steps{
+				git: branch 'main' , url: 'https://github.com/OmkarKuratti/Github-practice.git'
+			}
+		}
+
+		stage('shell script'){
+			steps{
+				sh './script.sh'
+			}
+		}
+	}
+}
